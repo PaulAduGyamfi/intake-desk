@@ -1,30 +1,15 @@
 [project]
 name = "intake-desk"
 version = "0.1.0"
-description = "LLM and agent service: a FastAPI app with JSON completions, SSE streaming, an example tool-calling agent, API key auth, a stable error contract, request IDs and structured JSON logs. Connects to OpenAI-compatible APIs through llmkit, and optionally to Grafana through OpenTelemetry. Includes tests, CI, Docker, Cloud Run deploys, and folders for prompts, evals and project docs."
+description = "Checks an import shipment's papers for what the FDA needs, and writes the email asking the customer for anything that's missing. A demo on made-up papers."
 keywords = [
-    "llm",
-    "agents",
-    "tool-calling",
-    "fastapi",
-    "llmkit",
-    "openai",
-    "async",
-    "completions",
-    "streaming",
-    "sse",
-    "authentication",
-    "pydantic",
-    "uvicorn",
-    "structured-logging",
-    "opentelemetry",
-    "grafana",
-    "observability",
-    "cost-tracking",
+    "customs",
+    "fda",
+    "document-ai",
+    "structured-output",
     "evals",
-    "docker",
-    "cloud-run",
-    "uv",
+    "llm",
+    "fastapi",
 ]
 readme = "README.md"
 authors = [
