@@ -1,4 +1,3 @@
-from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -7,8 +6,8 @@ class AppSettings(BaseSettings):
 
     model_config = SettingsConfigDict(env_file=".env", env_prefix="APP_", extra="ignore")
 
-    api_key: str = Field(min_length=1)
+    model: str = "gpt-4o-mini"  # reads the papers
 
 
 def get_app_settings() -> AppSettings:
-    return AppSettings()  # pyright: ignore[reportCallIssue]
+    return AppSettings()
