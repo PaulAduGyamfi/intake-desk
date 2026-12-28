@@ -12,7 +12,7 @@ it isn't connected to any broker or to the FDA.
 
 1. **Read.** An AI model copies what's printed on the papers into a fixed form. It doesn't
    judge anything.
-2. **Check.** Eight plain rules look for what's missing. They come from the FDA's list of
+2. **Check.** Six plain rules look for what's missing. They come from the FDA's list of
    [common mistakes](https://www.fda.gov/industry/entry-submission/common-entry-submission-errors).
 3. **Ask.** It writes one email that covers everything the customer still has to send. A
    person decides whether to send it.
