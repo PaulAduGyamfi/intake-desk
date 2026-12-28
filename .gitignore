@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 llm_calls.jsonl
 labs/results/
+docs/private/
