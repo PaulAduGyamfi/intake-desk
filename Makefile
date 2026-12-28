@@ -10,5 +10,5 @@ dashboard:
 test:   ; uv run pytest -q
 lint:   ; uv run ruff check . && uv run ruff format --check . && uv run pyright
 fmt:    ; uv run ruff format . && uv run ruff check --fix .
-# Public URL: the app checks APP_API_KEY itself. See the README for its settings.
+# Anyone with the link can open it.
 deploy: ; gcloud run deploy $(notdir $(CURDIR)) --source . --region us-central1 --allow-unauthenticated

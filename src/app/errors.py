@@ -4,9 +4,8 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from llmkit import ProviderError, request_id
+from pydantic import BaseModel
 from starlette.exceptions import HTTPException as StarletteHTTPException
-
-from .schemas import ErrorBody, ErrorDetail
 
 log = logging.getLogger(__name__)
 
@@ -21,12 +20,18 @@ _CODES = {
 }
 
 
-def error_body(code: str, message: str) -> ErrorBody:
-    return ErrorBody(error=ErrorDetail(code=code, message=message, request_id=request_id.get()))
+class ErrorDetail(BaseModel):
+    code: str
+    message: str
+    request_id: str
+
+
+class ErrorBody(BaseModel):
+    error: ErrorDetail
 
 
 def error_response(status: int, code: str, message: str) -> JSONResponse:
-    body = error_body(code, message)
+    body = ErrorBody(error=ErrorDetail(code=code, message=message, request_id=request_id.get()))
     return JSONResponse(
         status_code=status, content=body.model_dump(), headers={"X-Request-ID": request_id.get()}
     )
@@ -69,15 +74,6 @@ def map_provider_error(exc: ProviderError) -> tuple[int, str, str]:
 async def handle_provider(request: Request, exc: Exception) -> JSONResponse:
     assert isinstance(exc, ProviderError)
     return error_response(*map_provider_error(exc))
-
-
-def stream_error(exc: Exception) -> ErrorBody:
-    """The error for a stream that already sent its 200 status."""
-    if isinstance(exc, ProviderError):
-        _, code, message = map_provider_error(exc)
-        return error_body(code, message)
-    log.error("unhandled error in stream", exc_info=exc)
-    return error_body("internal_error", "An internal error occurred.")
 
 
 async def handle_unexpected(request: Request, exc: Exception) -> JSONResponse:
