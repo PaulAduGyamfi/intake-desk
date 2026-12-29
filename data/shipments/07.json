@@ -1,0 +1,53 @@
+{
+  "planted": [
+    "deliver_to",
+    "description"
+  ],
+  "papers": {
+    "invoice_number": "MO-6099",
+    "seller": {
+      "name": "Molo Vecchio Trading S.r.l.",
+      "address": "9 Via del Molo, Genoa, Italy"
+    },
+    "buyer": {
+      "name": "Corner Pantry Foods LLC",
+      "address": "410 Sample Avenue, Brooklyn, NY 11238"
+    },
+    "shipper": {
+      "name": "Molo Vecchio Trading S.r.l.",
+      "address": "9 Via del Molo, Genoa, Italy"
+    },
+    "deliver_to": {
+      "name": null,
+      "address": null
+    },
+    "goods": [
+      {
+        "description": "Foodstuff",
+        "maker": {
+          "name": "Pastificio Colle Alto",
+          "address": "31 Via dei Mulini, Parma, Italy"
+        },
+        "registration": "00020510586",
+        "packing": [
+          "50 cartons",
+          "20 packs",
+          "500 g"
+        ]
+      },
+      {
+        "description": "Almond biscotti",
+        "maker": {
+          "name": "Pastificio Colle Alto",
+          "address": "31 Via dei Mulini, Parma, Italy"
+        },
+        "registration": "00020510586",
+        "packing": [
+          "59 cartons",
+          "16 boxes",
+          "250 g"
+        ]
+      }
+    ]
+  }
+}

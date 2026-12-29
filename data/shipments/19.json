@@ -1,0 +1,53 @@
+{
+  "planted": [
+    "description",
+    "deliver_to"
+  ],
+  "papers": {
+    "invoice_number": "BL-7681",
+    "seller": {
+      "name": "Blue Quay Export Ltd.",
+      "address": "3 Kordon Street, Izmir, Turkey"
+    },
+    "buyer": {
+      "name": "Corner Pantry Foods LLC",
+      "address": "410 Sample Avenue, Brooklyn, NY 11238"
+    },
+    "shipper": {
+      "name": "Blue Quay Export Ltd.",
+      "address": "3 Kordon Street, Izmir, Turkey"
+    },
+    "deliver_to": {
+      "name": null,
+      "address": null
+    },
+    "goods": [
+      {
+        "description": "Foodstuff",
+        "maker": {
+          "name": "Ege Orchard Foods",
+          "address": "18 Orchard Road, Manisa, Turkey"
+        },
+        "registration": "00030999060",
+        "packing": [
+          "63 cartons",
+          "30 pouches",
+          "250 g"
+        ]
+      },
+      {
+        "description": "Sesame halva",
+        "maker": {
+          "name": "Ege Orchard Foods",
+          "address": "18 Orchard Road, Manisa, Turkey"
+        },
+        "registration": "00030999060",
+        "packing": [
+          "78 cartons",
+          "18 tubs",
+          "350 g"
+        ]
+      }
+    ]
+  }
+}

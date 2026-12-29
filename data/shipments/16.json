@@ -1,0 +1,54 @@
+{
+  "planted": [
+    "description",
+    "deliver_to",
+    "shipper"
+  ],
+  "papers": {
+    "invoice_number": "LO-3109",
+    "seller": {
+      "name": "Lotus Harbor Trading Co., Ltd.",
+      "address": "22 Pier Road, Ho Chi Minh City, Vietnam"
+    },
+    "buyer": {
+      "name": "Hillside Grocers Inc.",
+      "address": "95 Sample Street, Yonkers, NY 10701"
+    },
+    "shipper": {
+      "name": null,
+      "address": null
+    },
+    "deliver_to": {
+      "name": null,
+      "address": null
+    },
+    "goods": [
+      {
+        "description": "Foodstuff",
+        "maker": {
+          "name": "Song Xanh Cashew Factory",
+          "address": "Lot 8, Road 3, Long An, Vietnam"
+        },
+        "registration": "00087291048",
+        "packing": [
+          "71 cartons",
+          "24 packs",
+          "150 g"
+        ]
+      },
+      {
+        "description": "Cashew brittle bars",
+        "maker": {
+          "name": "Song Xanh Cashew Factory",
+          "address": "Lot 8, Road 3, Long An, Vietnam"
+        },
+        "registration": "00087291048",
+        "packing": [
+          "62 cartons",
+          "48 bars",
+          "40 g"
+        ]
+      }
+    ]
+  }
+}

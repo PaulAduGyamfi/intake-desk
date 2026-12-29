@@ -1,0 +1,52 @@
+{
+  "planted": [
+    "deliver_to"
+  ],
+  "papers": {
+    "invoice_number": "BL-8382",
+    "seller": {
+      "name": "Blue Quay Export Ltd.",
+      "address": "3 Kordon Street, Izmir, Turkey"
+    },
+    "buyer": {
+      "name": "Hillside Grocers Inc.",
+      "address": "95 Sample Street, Yonkers, NY 10701"
+    },
+    "shipper": {
+      "name": "Blue Quay Export Ltd.",
+      "address": "3 Kordon Street, Izmir, Turkey"
+    },
+    "deliver_to": {
+      "name": null,
+      "address": null
+    },
+    "goods": [
+      {
+        "description": "Dried apricots",
+        "maker": {
+          "name": "Ege Orchard Foods",
+          "address": "18 Orchard Road, Manisa, Turkey"
+        },
+        "registration": "00058313610",
+        "packing": [
+          "76 cartons",
+          "30 pouches",
+          "250 g"
+        ]
+      },
+      {
+        "description": "Sesame halva",
+        "maker": {
+          "name": "Ege Orchard Foods",
+          "address": "18 Orchard Road, Manisa, Turkey"
+        },
+        "registration": "00058313610",
+        "packing": [
+          "60 cartons",
+          "18 tubs",
+          "350 g"
+        ]
+      }
+    ]
+  }
+}

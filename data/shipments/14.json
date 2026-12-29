@@ -1,0 +1,48 @@
+{
+  "planted": [
+    "quantity"
+  ],
+  "papers": {
+    "invoice_number": "BL-4994",
+    "seller": {
+      "name": "Blue Quay Export Ltd.",
+      "address": "3 Kordon Street, Izmir, Turkey"
+    },
+    "buyer": {
+      "name": "Three Rivers Market LLC",
+      "address": "12 Sample Plaza, Jersey City, NJ 07302"
+    },
+    "shipper": {
+      "name": "Blue Quay Export Ltd.",
+      "address": "3 Kordon Street, Izmir, Turkey"
+    },
+    "deliver_to": {
+      "name": "Jamaica Bay Storage",
+      "address": "148 Sample Boulevard, Jamaica, NY 11434"
+    },
+    "goods": [
+      {
+        "description": "Dried apricots",
+        "maker": {
+          "name": "Ege Orchard Foods",
+          "address": "18 Orchard Road, Manisa, Turkey"
+        },
+        "registration": "00078796435",
+        "packing": [
+          "62 cartons"
+        ]
+      },
+      {
+        "description": "Sesame halva",
+        "maker": {
+          "name": "Ege Orchard Foods",
+          "address": "18 Orchard Road, Manisa, Turkey"
+        },
+        "registration": "00078796435",
+        "packing": [
+          "61 cartons"
+        ]
+      }
+    ]
+  }
+}
