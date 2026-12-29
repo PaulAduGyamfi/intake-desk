@@ -1,0 +1,50 @@
+{
+  "planted": [
+    "quantity",
+    "shipper",
+    "registration"
+  ],
+  "papers": {
+    "invoice_number": "SI-2215",
+    "seller": {
+      "name": "Siam Lantern Trading Co., Ltd.",
+      "address": "77 Harbor Lane, Bangkok, Thailand"
+    },
+    "buyer": {
+      "name": "Hillside Grocers Inc.",
+      "address": "95 Sample Street, Yonkers, NY 10701"
+    },
+    "shipper": {
+      "name": null,
+      "address": null
+    },
+    "deliver_to": {
+      "name": "Dock 4 Warehouse",
+      "address": "1500 Sample Parkway, Edison, NJ 08817"
+    },
+    "goods": [
+      {
+        "description": "Coconut milk in cans",
+        "maker": {
+          "name": "Chao Rice Mill",
+          "address": "5 Canal Road, Nakhon Pathom, Thailand"
+        },
+        "registration": "0007396099",
+        "packing": [
+          "63 cartons"
+        ]
+      },
+      {
+        "description": "Seaweed rice crackers",
+        "maker": {
+          "name": "Chao Rice Mill",
+          "address": "5 Canal Road, Nakhon Pathom, Thailand"
+        },
+        "registration": "0007396099",
+        "packing": [
+          "76 cartons"
+        ]
+      }
+    ]
+  }
+}

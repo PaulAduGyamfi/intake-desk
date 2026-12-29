@@ -1,0 +1,52 @@
+{
+  "planted": [
+    "registration"
+  ],
+  "papers": {
+    "invoice_number": "MO-4381",
+    "seller": {
+      "name": "Molo Vecchio Trading S.r.l.",
+      "address": "9 Via del Molo, Genoa, Italy"
+    },
+    "buyer": {
+      "name": "Hillside Grocers Inc.",
+      "address": "95 Sample Street, Yonkers, NY 10701"
+    },
+    "shipper": {
+      "name": "Molo Vecchio Trading S.r.l.",
+      "address": "9 Via del Molo, Genoa, Italy"
+    },
+    "deliver_to": {
+      "name": "Dock 4 Warehouse",
+      "address": "1500 Sample Parkway, Edison, NJ 08817"
+    },
+    "goods": [
+      {
+        "description": "Durum wheat spaghetti",
+        "maker": {
+          "name": "Pastificio Colle Alto",
+          "address": "31 Via dei Mulini, Parma, Italy"
+        },
+        "registration": "0004534144",
+        "packing": [
+          "64 cartons",
+          "20 packs",
+          "500 g"
+        ]
+      },
+      {
+        "description": "Almond biscotti",
+        "maker": {
+          "name": "Pastificio Colle Alto",
+          "address": "31 Via dei Mulini, Parma, Italy"
+        },
+        "registration": "0004534144",
+        "packing": [
+          "49 cartons",
+          "16 boxes",
+          "250 g"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "planted": [
+    "description"
+  ],
+  "papers": {
+    "invoice_number": "SI-8463",
+    "seller": {
+      "name": "Siam Lantern Trading Co., Ltd.",
+      "address": "77 Harbor Lane, Bangkok, Thailand"
+    },
+    "buyer": {
+      "name": "Hillside Grocers Inc.",
+      "address": "95 Sample Street, Yonkers, NY 10701"
+    },
+    "shipper": {
+      "name": "Siam Lantern Trading Co., Ltd.",
+      "address": "77 Harbor Lane, Bangkok, Thailand"
+    },
+    "deliver_to": {
+      "name": "Dock 4 Warehouse",
+      "address": "1500 Sample Parkway, Edison, NJ 08817"
+    },
+    "goods": [
+      {
+        "description": "Foodstuff",
+        "maker": {
+          "name": "Chao Rice Mill",
+          "address": "5 Canal Road, Nakhon Pathom, Thailand"
+        },
+        "registration": "00078634912",
+        "packing": [
+          "73 cartons",
+          "24 cans",
+          "400 ml"
+        ]
+      },
+      {
+        "description": "Seaweed rice crackers",
+        "maker": {
+          "name": "Chao Rice Mill",
+          "address": "5 Canal Road, Nakhon Pathom, Thailand"
+        },
+        "registration": "00078634912",
+        "packing": [
+          "49 cartons",
+          "36 packs",
+          "60 g"
+        ]
+      }
+    ]
+  }
+}

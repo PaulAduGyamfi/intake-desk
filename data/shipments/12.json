@@ -1,0 +1,50 @@
+{
+  "planted": [
+    "deliver_to",
+    "quantity",
+    "maker"
+  ],
+  "papers": {
+    "invoice_number": "MO-6690",
+    "seller": {
+      "name": "Molo Vecchio Trading S.r.l.",
+      "address": "9 Via del Molo, Genoa, Italy"
+    },
+    "buyer": {
+      "name": "Corner Pantry Foods LLC",
+      "address": "410 Sample Avenue, Brooklyn, NY 11238"
+    },
+    "shipper": {
+      "name": "Molo Vecchio Trading S.r.l.",
+      "address": "9 Via del Molo, Genoa, Italy"
+    },
+    "deliver_to": {
+      "name": null,
+      "address": null
+    },
+    "goods": [
+      {
+        "description": "Durum wheat spaghetti",
+        "maker": {
+          "name": null,
+          "address": null
+        },
+        "registration": "00097040205",
+        "packing": [
+          "68 cartons"
+        ]
+      },
+      {
+        "description": "Almond biscotti",
+        "maker": {
+          "name": null,
+          "address": null
+        },
+        "registration": "00097040205",
+        "packing": [
+          "75 cartons"
+        ]
+      }
+    ]
+  }
+}

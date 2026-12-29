@@ -1,0 +1,50 @@
+{
+  "planted": [],
+  "papers": {
+    "invoice_number": "BA-1284",
+    "seller": {
+      "name": "Banyan Gate Exports Pvt. Ltd.",
+      "address": "14 Dockside Road, Mumbai, India"
+    },
+    "buyer": {
+      "name": "Hillside Grocers Inc.",
+      "address": "95 Sample Street, Yonkers, NY 10701"
+    },
+    "shipper": {
+      "name": "Banyan Gate Exports Pvt. Ltd.",
+      "address": "14 Dockside Road, Mumbai, India"
+    },
+    "deliver_to": {
+      "name": "Jamaica Bay Storage",
+      "address": "148 Sample Boulevard, Jamaica, NY 11434"
+    },
+    "goods": [
+      {
+        "description": "Mango pickle in glass jars",
+        "maker": {
+          "name": "Nilgiri Valley Foods",
+          "address": "Plot 51, Mill Road, Coimbatore, India"
+        },
+        "registration": "00028833179",
+        "packing": [
+          "88 cartons",
+          "12 jars",
+          "400 g"
+        ]
+      },
+      {
+        "description": "Chickpea snacks",
+        "maker": {
+          "name": "Nilgiri Valley Foods",
+          "address": "Plot 51, Mill Road, Coimbatore, India"
+        },
+        "registration": "00028833179",
+        "packing": [
+          "42 cartons",
+          "40 pouches",
+          "200 g"
+        ]
+      }
+    ]
+  }
+}

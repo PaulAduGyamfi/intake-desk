@@ -1,0 +1,50 @@
+{
+  "planted": [],
+  "papers": {
+    "invoice_number": "BA-1592",
+    "seller": {
+      "name": "Banyan Gate Exports Pvt. Ltd.",
+      "address": "14 Dockside Road, Mumbai, India"
+    },
+    "buyer": {
+      "name": "Corner Pantry Foods LLC",
+      "address": "410 Sample Avenue, Brooklyn, NY 11238"
+    },
+    "shipper": {
+      "name": "Banyan Gate Exports Pvt. Ltd.",
+      "address": "14 Dockside Road, Mumbai, India"
+    },
+    "deliver_to": {
+      "name": "Eastline Cold Storage",
+      "address": "77 Depot Road, Newark, NJ 07105"
+    },
+    "goods": [
+      {
+        "description": "Mango pickle in glass jars",
+        "maker": {
+          "name": "Nilgiri Valley Foods",
+          "address": "Plot 51, Mill Road, Coimbatore, India"
+        },
+        "registration": "00038048866",
+        "packing": [
+          "21 cartons",
+          "12 jars",
+          "400 g"
+        ]
+      },
+      {
+        "description": "Chickpea snacks",
+        "maker": {
+          "name": "Nilgiri Valley Foods",
+          "address": "Plot 51, Mill Road, Coimbatore, India"
+        },
+        "registration": "00038048866",
+        "packing": [
+          "86 cartons",
+          "40 pouches",
+          "200 g"
+        ]
+      }
+    ]
+  }
+}

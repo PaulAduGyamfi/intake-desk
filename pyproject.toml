@@ -21,8 +21,11 @@ dependencies = [
     "llmkit",
     "opentelemetry-exporter-otlp-proto-http>=1.46.2",
     "opentelemetry-instrumentation-logging>=0.67b2",
+    "pdfplumber>=0.11.11",
+    "pillow>=13.0.0",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",
+    "reportlab>=5.2.0",
     "uvicorn[standard]>=0.55.0",
 ]
 
@@ -45,10 +48,12 @@ dev = [
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+pythonpath = ["scripts"]
 asyncio_default_fixture_loop_scope = "function"
 
 [tool.pyright]
 include = ["src", "tests"]
+extraPaths = ["src", "scripts"]
 typeCheckingMode = "strict"
 pythonVersion = "3.13"
 venvPath = "."

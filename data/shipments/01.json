@@ -1,0 +1,50 @@
+{
+  "planted": [
+    "maker",
+    "registration",
+    "quantity"
+  ],
+  "papers": {
+    "invoice_number": "LH-2207",
+    "seller": {
+      "name": "Lotus Harbor Trading Co., Ltd.",
+      "address": "22 Pier Road, Ho Chi Minh City, Vietnam"
+    },
+    "buyer": {
+      "name": "Corner Pantry Foods LLC",
+      "address": "410 Sample Avenue, Brooklyn, NY 11238"
+    },
+    "shipper": {
+      "name": "Lotus Harbor Trading Co., Ltd.",
+      "address": "22 Pier Road, Ho Chi Minh City, Vietnam"
+    },
+    "deliver_to": {
+      "name": "Dock 4 Warehouse",
+      "address": "1500 Sample Parkway, Edison, NJ 08817"
+    },
+    "goods": [
+      {
+        "description": "Roasted cashews, salted",
+        "maker": {
+          "name": null,
+          "address": null
+        },
+        "registration": null,
+        "packing": [
+          "40 cartons"
+        ]
+      },
+      {
+        "description": "Cashew brittle bars",
+        "maker": {
+          "name": null,
+          "address": null
+        },
+        "registration": null,
+        "packing": [
+          "25 cartons"
+        ]
+      }
+    ]
+  }
+}
