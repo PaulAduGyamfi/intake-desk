@@ -6,7 +6,7 @@ class AppSettings(BaseSettings):
 
     model_config = SettingsConfigDict(env_file=".env", env_prefix="APP_", extra="ignore")
 
-    model: str = "gpt-4o-mini"  # reads the papers
+    model: str = "gpt-6-luna"  # reads the papers
 
 
 def get_app_settings() -> AppSettings:

@@ -15,6 +15,8 @@ from pydantic import BaseModel
 from reportlab.lib.pagesizes import letter
 from reportlab.pdfgen import canvas
 
+from app.core.papers import Goods, Papers, Party
+
 OUT = Path("data/shipments")
 FOOTER = "SAMPLE. Every name, address and number here is made up."
 
@@ -112,27 +114,6 @@ WORDS = [
 ]
 
 
-class Party(BaseModel):
-    name: str | None
-    address: str | None
-
-
-class Item(BaseModel):
-    description: str
-    maker: Party
-    registration: str | None
-    packing: list[str]
-
-
-class Papers(BaseModel):
-    invoice_number: str
-    seller: Party
-    buyer: Party
-    shipper: Party
-    deliver_to: Party
-    goods: list[Item]
-
-
 class AnswerKey(BaseModel):
     planted: list[str]
     papers: Papers
@@ -155,7 +136,7 @@ def make_papers(i: int, planted: list[str]) -> Papers:
     if "registration" in planted:
         number = None if i % 2 else number[:-1]  # left off, or one digit short
     goods = [
-        Item(
+        Goods(
             description=name,
             maker=party(None if "maker" in planted else maker),
             registration=number,
