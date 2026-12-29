@@ -18,7 +18,8 @@ it isn't connected to any broker or to the FDA.
    person decides whether to send it.
 
 It won't file anything, choose FDA or tariff codes, or replace a licensed broker. The thinking
-behind it is in [docs/DISCOVERY.md](docs/DISCOVERY.md).
+behind it is in [docs/DISCOVERY.md](docs/DISCOVERY.md), and the design is in
+[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Run it
 
